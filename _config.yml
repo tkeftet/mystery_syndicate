@@ -1,0 +1,10 @@
+title: Mystery Syndicate — Legal & Support
+description: Privacy Policy, Terms of Service, and Account Deletion for the Mystery Syndicate mobile game.
+theme: jekyll-theme-primer
+
+# Give every page a layout so Markdown renders as styled HTML
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
